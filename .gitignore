@@ -1,0 +1,11 @@
+#lines starting with # are comments. Git ignores them
+
+__pycache__/
+#skips python's automatic cache files
+
+inventory.json
+#skips the fake inventory, make_inventory.[y rebuilds it every time.
+
+.DS_Store
+#skips a hidden file that macOS creates in folders.
+
